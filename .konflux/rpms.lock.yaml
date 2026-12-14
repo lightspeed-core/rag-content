@@ -11,6 +11,13 @@ arches:
     name: containers-common
     evr: 2:5.8-1.el9_6
     sourcerpm: containers-common-5.8-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/cpp-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
+    size: 10786326
+    checksum: sha256:e377de112511f81534a040661dd654e42c5fac15a17c72c2d99a7833fb4ece15
+    name: cpp
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/criu-3.19-1.3.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
     size: 553589
@@ -25,13 +32,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/crun-1.27-1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/crun-1.28-1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 245064
-    checksum: sha256:ee341318d2171cb5475ca806976c87b2ac8c592f883259afeadcc1152dc9ad4d
+    size: 245327
+    checksum: sha256:49c7743c1fc91362c49a7f0bacd04c8e81ca12d0e1f041ef333b06d95bb3af9c
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
     size: 62954
@@ -53,13 +60,20 @@ arches:
     name: fuse3-libs
     evr: 3.10.2-9.el9
     sourcerpm: fuse3-3.10.2-9.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libXrender-0.9.10-16.el9_6.1.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/g/gcc-11.5.0-6.el9_6.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 25866
-    checksum: sha256:c7d9de6eda39e56b64f86b9a85cb4d359258fc7d711f9ceeff7b8e2367387930
-    name: libXrender
-    evr: 0.9.10-16.el9_6.1
-    sourcerpm: libXrender-0.9.10-16.el9_6.1.src.rpm
+    size: 31255405
+    checksum: sha256:a3ceedbc055f16a9f2e6a03ef59832fb7ad196b8a0272e52d69c7b0502de8f81
+    name: gcc
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/g/gcc-c++-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
+    size: 12989582
+    checksum: sha256:e9c9ccc3ea93f2e220155d943fab2bcba8aabdd6e11ad299650df5604af4e2fc
+    name: gcc-c++
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libnet-1.2-7.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
     size: 62963
@@ -74,6 +88,13 @@ arches:
     name: libslirp
     evr: 4.4.0-8.el9
     sourcerpm: libslirp-4.4.0-8.el9.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libstdc++-devel-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
+    size: 2514426
+    checksum: sha256:681ccb9821f9845a311ffc8551bfafab1a3b79612729e1fddb815ccceaf98a4c
+    name: libstdc++-devel
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/p/python3.12-pip-23.2.1-4.el9.noarch.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
     size: 3377244
@@ -88,76 +109,76 @@ arches:
     name: python3.12-setuptools
     evr: 68.2.2-5.el9_6
     sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 37826
-    checksum: sha256:d88a0bc872410e9be74e610e204c137278fdb70e90382d04e28845991140e146
+    size: 38555
+    checksum: sha256:0cc9b8c12c7c4d2d63797d162e2832a63caaba57fe3e5a021de3b4210fed9730
     name: ruby
-    evr: 3.3.12-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-default-gems-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.noarch.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-default-gems-3.3.14-1.module+el9.6.0+25469+bd1c21dd.noarch.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 47352
-    checksum: sha256:869c2f0b23f803fd67c5a51c886e283b5eb9940e5e7e2c6762e7f07e850083ff
+    size: 47697
+    checksum: sha256:3bbceffbdfeacc14da7d1a2a33cd8b7183bccbf57609a8507fa5fde2e7f2a14a
     name: ruby-default-gems
-    evr: 3.3.12-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-libs-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.aarch64.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/ruby-libs-3.3.14-1.module+el9.6.0+25469+bd1c21dd.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 4228082
-    checksum: sha256:a1d2638f277830dfa2302df5d56bfa2183cdb1205fac9bf5bed6a9fefe8a2068
+    size: 4232074
+    checksum: sha256:0a14682ada3fdf5879e1ea21308d3c37d3169681b2284cd8750fb467ab5ba57d
     name: ruby-libs
-    evr: 3.3.12-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-bigdecimal-3.1.5-6.module+el9.6.0+24618+75aeb29f.1.aarch64.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-bigdecimal-3.1.5-6.module+el9.6.0+25280+33ef0ed0.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 65910
-    checksum: sha256:d2b58ea5928c2fbecf40afa7dbc29e46c5bbb3a4b7ec3ea07ff4cce327abbb41
+    size: 65839
+    checksum: sha256:f93497aa34f33692cfc8878cfe6833204c1efca0b9deaf67d674a701626db71c
     name: rubygem-bigdecimal
-    evr: 3.1.5-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-bundler-2.5.22-6.module+el9.6.0+24954+a3e9682a.2.noarch.rpm
+    evr: 3.1.5-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-bundler-2.5.22-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 497698
-    checksum: sha256:507a9fccd3a5342e2ba4a2156793ec874343227f29fec259b038d1f6273a5335
+    size: 498800
+    checksum: sha256:d614f8704c3f820c37de4ecb83245d8ac7bf7fa7f805e05231802bbb875e644a
     name: rubygem-bundler
-    evr: 2.5.22-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-io-console-0.7.1-6.module+el9.6.0+24618+75aeb29f.1.aarch64.rpm
+    evr: 2.5.22-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-io-console-0.7.1-6.module+el9.6.0+25280+33ef0ed0.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 22336
-    checksum: sha256:2e6113dab7f472a5b79080af84ab405b7c8f21b0f3324e0f874ea5e60ef8ea82
+    size: 22489
+    checksum: sha256:7cd9351aa84101771e98225a5d816bf19d511aabad133afa163e66bf9f308731
     name: rubygem-io-console
-    evr: 0.7.1-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-json-2.7.2-6.module+el9.6.0+24618+75aeb29f.1.aarch64.rpm
+    evr: 0.7.1-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-json-2.7.2-6.module+el9.6.0+25280+33ef0ed0.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 56565
-    checksum: sha256:bbec41251dbffde83ca401d91e3f15101e477338dfe10f807dcb78672719a308
+    size: 56823
+    checksum: sha256:ed1b920838e17151152296c2cae05be7a461f6a528fcef8cc047aa4c092dd18d
     name: rubygem-json
-    evr: 2.7.2-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-psych-5.1.2-6.module+el9.6.0+24618+75aeb29f.1.aarch64.rpm
+    evr: 2.7.2-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-psych-5.1.2-6.module+el9.6.0+25280+33ef0ed0.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 57454
-    checksum: sha256:801ab694e5e1dd3ec721ab433289c2c3d9881e1346a97246e36566b5209c1018
+    size: 57989
+    checksum: sha256:f647d7f400446479c2db10cb3ea2daf1db80621548b45cabb18a04802cf1a590
     name: rubygem-psych
-    evr: 5.1.2-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-rdoc-6.6.3.1-6.module+el9.6.0+24618+75aeb29f.1.noarch.rpm
+    evr: 5.1.2-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygem-rdoc-6.6.3.1-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 514212
-    checksum: sha256:67f98e4376a45ed5c3783e27c604f7d98cadaf8d9bff8e8cf71b2c7453a914d3
+    size: 516204
+    checksum: sha256:4e1f4cfb78d7b7c7d24c36ef1062a301d734950b9091c10095d9e769237972b5
     name: rubygem-rdoc
-    evr: 6.6.3.1-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygems-3.5.22-6.module+el9.6.0+24954+a3e9682a.2.noarch.rpm
+    evr: 6.6.3.1-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/r/rubygems-3.5.22-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 430881
-    checksum: sha256:2106e9def8fae861557b75a11d371c2789eeb6d2df1134af03342b2194db893a
+    size: 431693
+    checksum: sha256:fc4ef0e6107ded78382f3aced0a11b7af7d5b1d925364244c86e1b6d8143519f
     name: rubygems
-    evr: 3.5.22-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
+    evr: 3.5.22-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/s/skopeo-1.22.2-7.el9_6.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
     size: 8319398
@@ -172,20 +193,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/t/tesseract-4.1.1-7.el9_6.2.aarch64.rpm
-    repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 1258270
-    checksum: sha256:73d3f53a31ae124e7478cf6386bc0a377cd583282c9a562d04f11b6b383d6c4f
-    name: tesseract
-    evr: 4.1.1-7.el9_6.2
-    sourcerpm: tesseract-4.1.1-7.el9_6.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/y/yajl-2.1.0-25.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 42219
-    checksum: sha256:a6becc709b5431b18ccebd844278598f01f05bfd57dc1abfaa1680d5b8edc8ac
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
     size: 8718
@@ -200,6 +207,34 @@ arches:
     name: kmod
     evr: 28-10.el9
     sourcerpm: kmod-28-10.el9.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/l/libgcc-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
+    size: 72308
+    checksum: sha256:d78df3bb93a7236ff022e1286efb6bd0b717f11118c59ce18e34fbf934b30a5e
+    name: libgcc
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/l/libgfortran-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
+    size: 429771
+    checksum: sha256:9cd3a7caf4ac7de51abbc520abb6864a2b757e098c54902316a4d72f6e985152
+    name: libgfortran
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/l/libgomp-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
+    size: 257009
+    checksum: sha256:08ea2203b150e00f27fd5fced51cfecf8e72b4bacdca9ad05d371421a116d1b2
+    name: libgomp
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/l/libstdc++-11.5.0-6.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
+    size: 706807
+    checksum: sha256:1e21c7f42f19be0759ba4bf47d24d793a81a5d16ecdc85bf0c702a42019f3cbe
+    name: libstdc++
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/p/protobuf-c-1.3.3-13.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
     size: 38582
@@ -207,20 +242,6 @@ arches:
     name: protobuf-c
     evr: 1.3.3-13.el9
     sourcerpm: protobuf-c-1.3.3-13.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/p/python3-3.9.21-2.el9_6.8.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
-    size: 25402
-    checksum: sha256:8863c2bd6f0d5143bce4a68b1d7b34e899474b6f3a9545a1d58d0ac3b765ef59
-    name: python3
-    evr: 3.9.21-2.el9_6.8
-    sourcerpm: python3.9-3.9.21-2.el9_6.8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/p/python3-libs-3.9.21-2.el9_6.8.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
-    size: 8460999
-    checksum: sha256:f56e8d337194a9a93bd2d04c1ed0284afef5ee0583a3504630ab46fc430f28db
-    name: python3-libs
-    evr: 3.9.21-2.el9_6.8
-    sourcerpm: python3.9-3.9.21-2.el9_6.8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/s/shadow-utils-subid-4.9-12.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms__9_DOT_6
     size: 89073
@@ -230,10 +251,10 @@ arches:
     sourcerpm: shadow-utils-4.9-12.el9.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/repodata/b2d1b5cd36eb8604886874106d4cf8e61e8a707824049cc3c0bd61b35a6d46ae-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/repodata/b21e3710058174d4c3f267e0b8ac21bcca6c97105f7fe54f3b84dd272f5ac315-modules.yaml.gz
     repoid: rhel-9-for-aarch64-appstream-eus-rpms__9_DOT_6
-    size: 49415
-    checksum: sha256:b2d1b5cd36eb8604886874106d4cf8e61e8a707824049cc3c0bd61b35a6d46ae
+    size: 50887
+    checksum: sha256:b21e3710058174d4c3f267e0b8ac21bcca6c97105f7fe54f3b84dd272f5ac315
 - arch: x86_64
   packages:
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/containers-common-5.8-1.el9_6.x86_64.rpm
@@ -243,6 +264,13 @@ arches:
     name: containers-common
     evr: 2:5.8-1.el9_6
     sourcerpm: containers-common-5.8-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/cpp-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
+    size: 11213256
+    checksum: sha256:ed732b6eb6c33bf59362e49b74a9d5805fe6cd464fef04ba84f769b2bef1f585
+    name: cpp
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/criu-3.19-1.3.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
     size: 568833
@@ -257,13 +285,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/crun-1.27-1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/crun-1.28-1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 261140
-    checksum: sha256:2764ddb0593bbf94c10ab8c3cf28d0154115edb8f825539b63d40a28c89737f6
+    size: 261992
+    checksum: sha256:f963a18c2202173620e49c68572189094e68fda496ee7fcdbd4d217784751920
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
     size: 66834
@@ -285,13 +313,20 @@ arches:
     name: fuse3-libs
     evr: 3.10.2-9.el9
     sourcerpm: fuse3-3.10.2-9.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libXrender-0.9.10-16.el9_6.1.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/g/gcc-11.5.0-6.el9_6.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 26762
-    checksum: sha256:c90353e7f638cc60b436faebeac67172c902738f3c87ea2fe163e4bc49d40566
-    name: libXrender
-    evr: 0.9.10-16.el9_6.1
-    sourcerpm: libXrender-0.9.10-16.el9_6.1.src.rpm
+    size: 33964632
+    checksum: sha256:f6e4ca810de06980fe81a51930c4d9911c721e26740995036be417699aa54728
+    name: gcc
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/g/gcc-c++-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
+    size: 13469960
+    checksum: sha256:a117c9c93b9f849d5991140712f4aced6000e2ed2bb11809d8624c814b41e18a
+    name: gcc-c++
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libnet-1.2-7.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
     size: 61278
@@ -306,6 +341,13 @@ arches:
     name: libslirp
     evr: 4.4.0-8.el9
     sourcerpm: libslirp-4.4.0-8.el9.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libstdc++-devel-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
+    size: 2520113
+    checksum: sha256:45c32e5ea564dd309633a0a960e928621ccda07419212bacc080d2ae462079c6
+    name: libstdc++-devel
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/p/python3.12-pip-23.2.1-4.el9.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
     size: 3377244
@@ -320,76 +362,76 @@ arches:
     name: python3.12-setuptools
     evr: 68.2.2-5.el9_6
     sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 37995
-    checksum: sha256:2c8a3514ccca32c17851124c55957ebd4eb10f4de68fbd91c5835904be31034f
+    size: 38737
+    checksum: sha256:011c72185d32569e6ed5406343109e99719c9f97c2b4689e706ccde58f176b21
     name: ruby
-    evr: 3.3.12-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-default-gems-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.noarch.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-default-gems-3.3.14-1.module+el9.6.0+25469+bd1c21dd.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 47352
-    checksum: sha256:869c2f0b23f803fd67c5a51c886e283b5eb9940e5e7e2c6762e7f07e850083ff
+    size: 47697
+    checksum: sha256:3bbceffbdfeacc14da7d1a2a33cd8b7183bccbf57609a8507fa5fde2e7f2a14a
     name: ruby-default-gems
-    evr: 3.3.12-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-libs-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.x86_64.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/ruby-libs-3.3.14-1.module+el9.6.0+25469+bd1c21dd.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 4292143
-    checksum: sha256:f7efdcf105feef74c1110bcc4b327df65aa9bbfd06fe3e9bd1a7368fc251ceaf
+    size: 4300741
+    checksum: sha256:2965502cd82d12684564dc66065392154ab6d3d45f0a07018d1c19d2aea30452
     name: ruby-libs
-    evr: 3.3.12-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-bigdecimal-3.1.5-6.module+el9.6.0+24618+75aeb29f.1.x86_64.rpm
+    evr: 3.3.14-1.module+el9.6.0+25469+bd1c21dd
+    sourcerpm: ruby-3.3.14-1.module+el9.6.0+25469+bd1c21dd.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-bigdecimal-3.1.5-6.module+el9.6.0+25280+33ef0ed0.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 66605
-    checksum: sha256:7911ab1b958349749a30910906f1de6905850da94f218d92dca445e023da7bb7
+    size: 66865
+    checksum: sha256:ec705ecd2964f361500346a1eefbd4189980598b008674c7288db206b8cefa80
     name: rubygem-bigdecimal
-    evr: 3.1.5-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-bundler-2.5.22-6.module+el9.6.0+24954+a3e9682a.2.noarch.rpm
+    evr: 3.1.5-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-bundler-2.5.22-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 497698
-    checksum: sha256:507a9fccd3a5342e2ba4a2156793ec874343227f29fec259b038d1f6273a5335
+    size: 498800
+    checksum: sha256:d614f8704c3f820c37de4ecb83245d8ac7bf7fa7f805e05231802bbb875e644a
     name: rubygem-bundler
-    evr: 2.5.22-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-io-console-0.7.1-6.module+el9.6.0+24618+75aeb29f.1.x86_64.rpm
+    evr: 2.5.22-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-io-console-0.7.1-6.module+el9.6.0+25280+33ef0ed0.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 22819
-    checksum: sha256:5fffa5462bafb0dbcc6aff9063db1fe0daa8c5b4ab8a10800da2c1ba2e3489b4
+    size: 22985
+    checksum: sha256:fb658bb48b1b6bd5a66a7b45a11589c3dcea959047a029a5ab0222a4c4f52e48
     name: rubygem-io-console
-    evr: 0.7.1-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-json-2.7.2-6.module+el9.6.0+24618+75aeb29f.1.x86_64.rpm
+    evr: 0.7.1-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-json-2.7.2-6.module+el9.6.0+25280+33ef0ed0.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 57978
-    checksum: sha256:9372220c5180044681c58912a129a74000d9cead064c4729938a956ed0321484
+    size: 58210
+    checksum: sha256:8da1afce2d285fe89f26e7092d467ac39183a0ae5432977ff661cf6a7fba3feb
     name: rubygem-json
-    evr: 2.7.2-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-psych-5.1.2-6.module+el9.6.0+24618+75aeb29f.1.x86_64.rpm
+    evr: 2.7.2-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-psych-5.1.2-6.module+el9.6.0+25280+33ef0ed0.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 58321
-    checksum: sha256:4c017c5969d08d32ba76c3eb9dbbf9c1a640f2a8a7312e1bedf3aa8b34e3f31a
+    size: 58551
+    checksum: sha256:e0c3aba8b8b71cf27c1bf3ff1097b42d933d499dd2650c2e9a08912ef7311cfb
     name: rubygem-psych
-    evr: 5.1.2-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-rdoc-6.6.3.1-6.module+el9.6.0+24618+75aeb29f.1.noarch.rpm
+    evr: 5.1.2-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygem-rdoc-6.6.3.1-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 514212
-    checksum: sha256:67f98e4376a45ed5c3783e27c604f7d98cadaf8d9bff8e8cf71b2c7453a914d3
+    size: 516204
+    checksum: sha256:4e1f4cfb78d7b7c7d24c36ef1062a301d734950b9091c10095d9e769237972b5
     name: rubygem-rdoc
-    evr: 6.6.3.1-6.module+el9.6.0+24618+75aeb29f.1
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24618+75aeb29f.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygems-3.5.22-6.module+el9.6.0+24954+a3e9682a.2.noarch.rpm
+    evr: 6.6.3.1-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/r/rubygems-3.5.22-6.module+el9.6.0+25280+33ef0ed0.4.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 430881
-    checksum: sha256:2106e9def8fae861557b75a11d371c2789eeb6d2df1134af03342b2194db893a
+    size: 431693
+    checksum: sha256:fc4ef0e6107ded78382f3aced0a11b7af7d5b1d925364244c86e1b6d8143519f
     name: rubygems
-    evr: 3.5.22-6.module+el9.6.0+24954+a3e9682a.2
-    sourcerpm: ruby-3.3.12-6.module+el9.6.0+24954+a3e9682a.2.src.rpm
+    evr: 3.5.22-6.module+el9.6.0+25280+33ef0ed0.4
+    sourcerpm: ruby-3.3.12-6.module+el9.6.0+25280+33ef0ed0.4.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/s/skopeo-1.22.2-7.el9_6.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
     size: 9242784
@@ -404,20 +446,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/t/tesseract-4.1.1-7.el9_6.2.x86_64.rpm
-    repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 1349235
-    checksum: sha256:337ff44b50a40f7d419ecaf6e85d669e35f1b1251ff3493b8dd933eb5d995263
-    name: tesseract
-    evr: 4.1.1-7.el9_6.2
-    sourcerpm: tesseract-4.1.1-7.el9_6.2.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/y/yajl-2.1.0-25.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 42487
-    checksum: sha256:f7503f34d5095303db5c57c70c5edb890dab7d0bba5920f3dcc44d7835449555
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
     size: 8750
@@ -432,6 +460,41 @@ arches:
     name: kmod
     evr: 28-10.el9
     sourcerpm: kmod-28-10.el9.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/l/libgcc-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
+    size: 78497
+    checksum: sha256:4be5371bdb5db30cb927cdf79575e416c736741a968eb19ff56ae70219b87749
+    name: libgcc
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/l/libgfortran-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
+    size: 808248
+    checksum: sha256:01b2b78867a00c10c4aa4b41ff07e0402591f07b2d702ec8100a2a57bc9442d4
+    name: libgfortran
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/l/libgomp-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
+    size: 258632
+    checksum: sha256:b468c5692d1b27f598dc49c435e6a6fab7bc8b52dec52c5f54c14ae3a4a5113d
+    name: libgomp
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/l/libquadmath-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
+    size: 183771
+    checksum: sha256:c7878bc8f25e0744f3e85fbf2292326086c73cd38640f48d6d9af672859e2fea
+    name: libquadmath
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/l/libstdc++-11.5.0-6.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
+    size: 744552
+    checksum: sha256:95f4857ddfb6b192f88ba2b421794620f603f4c8e55ae9a60e095664439867ce
+    name: libstdc++
+    evr: 11.5.0-6.el9_6.1
+    sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/p/protobuf-c-1.3.3-13.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
     size: 38224
@@ -439,20 +502,6 @@ arches:
     name: protobuf-c
     evr: 1.3.3-13.el9
     sourcerpm: protobuf-c-1.3.3-13.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/p/python3-3.9.21-2.el9_6.8.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
-    size: 25461
-    checksum: sha256:ecee9400f52388342a88145973adbd6f7e728725f553b1d70608ef8a03c76204
-    name: python3
-    evr: 3.9.21-2.el9_6.8
-    sourcerpm: python3.9-3.9.21-2.el9_6.8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/p/python3-libs-3.9.21-2.el9_6.8.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
-    size: 8475140
-    checksum: sha256:899f61dce826e133bea087fd249e8b0bef69b86e5f162d81335c019d095aa505
-    name: python3-libs
-    evr: 3.9.21-2.el9_6.8
-    sourcerpm: python3.9-3.9.21-2.el9_6.8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/s/shadow-utils-subid-4.9-12.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms__9_DOT_6
     size: 90389
@@ -462,7 +511,7 @@ arches:
     sourcerpm: shadow-utils-4.9-12.el9.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/repodata/84e4d08cd7c243252a14b4e8d0b8fafc92a1fec63409714da69a2764edf0dad9-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/repodata/2d97d1ca56b2c3859b4601ed809af292ef2c1e707cbe06cd5b9443cbf83d130e-modules.yaml.gz
     repoid: rhel-9-for-x86_64-appstream-eus-rpms__9_DOT_6
-    size: 47596
-    checksum: sha256:84e4d08cd7c243252a14b4e8d0b8fafc92a1fec63409714da69a2764edf0dad9
+    size: 50864
+    checksum: sha256:2d97d1ca56b2c3859b4601ed809af292ef2c1e707cbe06cd5b9443cbf83d130e

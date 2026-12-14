@@ -16,15 +16,20 @@ packages:
     openexr-libs,
     skopeo,
   ]
-
 upgradePackages:
-  [
-    libXrender,
-    python3,
-    python3-libs,
-    tesseract,
-  ]
-
+  - emacs-filesystem
+  - libxslt
+  - cpp
+  - gcc
+  - gcc-c++
+  - libgcc
+  - libgfortran
+  - libgomp
+  - name: libquadmath
+    arches:
+      only: x86_64
+  - libstdc++
+  - libstdc++-devel
 moduleEnable:
   - "ruby:3.3"
 contentOrigin:
