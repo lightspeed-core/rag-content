@@ -1,0 +1,5 @@
+# Bootstrap tools installed with pip in the Containerfile. Not project dependencies.
+# The RHOAI 3.5 base image no longer ships uv. Newest uv wheel on the 3.4 CPU index
+# with both x86_64 and aarch64 builds.
+--index-url https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.4/cpu-ubi9/simple/
+uv==0.11.15
