@@ -57,6 +57,7 @@ RUN ${RUNTIME_DNF_COMMAND} -y module enable ruby:3.3 && \
     rubygems rubygem-bundler \
     skopeo && \
     ${RUNTIME_DNF_COMMAND} update -y --nodocs && \
+    if rpm -q emacs-filesystem >/dev/null 2>&1; then rpm -e --nodeps emacs-filesystem; fi && \
     ${RUNTIME_DNF_COMMAND} clean all
 
 WORKDIR /rag-content
