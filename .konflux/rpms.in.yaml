@@ -17,17 +17,19 @@ packages:
     skopeo,
   ]
 upgradePackages:
-  [
-    python3-libs,
-    python3,
-    tesseract,
-    libXrender,
-    cpp,
-    gcc-c++,
-    gcc,
-    libgfortran,
-    libstdc++-devel
-  ]
+  - emacs-filesystem
+  - libxslt
+  - cpp
+  - gcc
+  - gcc-c++
+  - libgcc
+  - libgfortran
+  - libgomp
+  - name: libquadmath
+    arches:
+      only: x86_64
+  - libstdc++
+  - libstdc++-devel
 moduleEnable:
   - "ruby:3.3"
 contentOrigin:
