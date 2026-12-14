@@ -15,8 +15,10 @@ RUN ${BUILDER_DNF_COMMAND} -y module enable ruby:3.3 && \
     ${BUILDER_DNF_COMMAND} clean all
 
 
-# Install uv package manager
-RUN pip3.12 install "uv>=0.7.20"
+# The RHOAI base image no longer ships uv. Install the wheel with pip.
+# Hermetic builds use the pin in .konflux/requirements.hermetic.txt.
+RUN if [ -f /cachi2/cachi2.env ]; then . /cachi2/cachi2.env; fi && \
+    pip3.12 install --no-cache-dir "uv>=0.7.20"
 
 WORKDIR /rag-content
 
