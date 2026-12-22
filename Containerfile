@@ -50,6 +50,8 @@ FROM ${RUNTIME_BASE_IMAGE}
 ARG RUNTIME_DNF_COMMAND=microdnf
 USER root
 
+# emacs-filesystem comes from the base image, is unused at runtime, and is
+# removed so unfixed Emacs CVEs are not shipped with the image.
 RUN ${RUNTIME_DNF_COMMAND} -y module enable ruby:3.3 && \
     ${RUNTIME_DNF_COMMAND} install -y --nodocs --setopt=keepcache=0 --setopt=tsflags=nodocs \
     python3.12 \
@@ -57,6 +59,9 @@ RUN ${RUNTIME_DNF_COMMAND} -y module enable ruby:3.3 && \
     rubygems rubygem-bundler \
     skopeo && \
     ${RUNTIME_DNF_COMMAND} update -y --nodocs && \
+    if rpm -q emacs-filesystem >/dev/null 2>&1; then \
+        ${RUNTIME_DNF_COMMAND} remove -y emacs-filesystem; \
+    fi && \
     ${RUNTIME_DNF_COMMAND} clean all
 
 WORKDIR /rag-content

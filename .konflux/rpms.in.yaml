@@ -18,9 +18,19 @@ packages:
   ]
 
 upgradePackages:
-  [
-    libbrotli,
-  ]
+  - cpp
+  - emacs-filesystem
+  - gcc
+  - gcc-c++
+  - libgfortran
+  # libquadmath is built for x86_64 only; aarch64 has no such package.
+  - name: libquadmath
+    arches:
+      only: x86_64
+  - libstdc++-devel
+  - libxslt
+  - openssh
+  - openssh-clients
 
 moduleEnable:
   - "ruby:3.3"
