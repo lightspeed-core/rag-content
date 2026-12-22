@@ -18,7 +18,7 @@ KONFLUX_DIR=".konflux"
 PROFILE="${1:-cpu}"
 case "$PROFILE" in
 cpu)
-	RHOAI_INDEX_URL="https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.4/cpu-ubi9/simple/"
+	RHOAI_INDEX_URL="https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.5/cpu-ubi9/simple/"
 	REQUIREMENTS_OVERRIDE="${KONFLUX_DIR}/requirements.overrides.txt"
 	WHEEL_FILE="${KONFLUX_DIR}/requirements.wheel.txt"
 	WHEEL_FILE_PYPI="${KONFLUX_DIR}/requirements.wheel.pypi.txt"
@@ -27,8 +27,8 @@ cpu)
 	WHEEL_HASH_FILE_PYPI="${KONFLUX_DIR}/requirements.hashes.wheel.pypi.txt"
 	BUILD_FILE="${KONFLUX_DIR}/requirements-build.txt"
 	TEKTON_PREFETCH_FILES=(
-		.tekton/rag-tool-pull-request.yaml
-		.tekton/rag-tool-push.yaml
+		.tekton/rag-content-cpu-0-8-pull-request.yaml
+		.tekton/rag-content-cpu-0-8-push.yaml
 	)
 	;;
 cuda)
@@ -56,7 +56,11 @@ SOURCE_FILE="requirements.source.txt"
 GEN_TAG="konflux_requirements.sh ($PROFILE)"
 
 # Prefetch as wheels for image pip/bootstrap (not project deps).
-EXTRA_WHEELS="uv-build,uv,pip,maturin"
+# These must also be pinned in requirements.hermetic.txt. binary.packages only
+# selects wheels vs sdists; Hermeto downloads a package only when a requirements
+# file requests it. Versions are the RHOAI 3.5 rebuilds used by lightspeed-stack.
+EXTRA_WHEELS="uv,pip,maturin"
+HERMETIC_PINS=$'uv==0.13.5\npip==26.1.2\nmaturin==1.14.1'
 # PyPI: wheel is last resort — expand this comma list only when hashed sdist path fails (Hermeto or Containerfile build).
 # hf-xet / jiter: Rust sdists fragile under Hermeto; psycopg2-binary: avoid pg_config sdist path.
 # tokenizers: PyPI publishes manylinux wheels; sdist requires Rust/cargo at image build — use wheel only.
@@ -164,6 +168,16 @@ rm -f "${SOURCE_FILE}.build"
 
 # pin maturin to the version available in the Red Hat registry
 sed -i 's/maturin==[0-9.]*/maturin==1.10.2/' "$BUILD_FILE"
+
+# Bootstrap tools for `pip install uv` during the hermetic image build.
+# The CPU pipeline prefetches .konflux/requirements.hermetic.txt; the CUDA
+# profile does not have that file, so leave the CPU pins in place.
+if [[ "$PROFILE" == cpu ]]; then
+	{
+		echo "--index-url $RHOAI_INDEX_URL"
+		printf '%s\n' "$HERMETIC_PINS"
+	} > "${KONFLUX_DIR}/requirements.hermetic.txt"
+fi
 
 # remove intermediate files
 rm "$RAW_REQ_FILE" "$WHEEL_FILE" "$WHEEL_FILE_PYPI" "$SOURCE_FILE"
